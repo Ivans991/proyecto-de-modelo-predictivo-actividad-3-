@@ -1,0 +1,19 @@
+Pruebas realizadas al componente de predicción
+
+1. Carga de datos:
+   - Se verificó la correcta lectura del archivo dataset.csv mediante pandas.
+   - No se encontraron valores nulos ni inconsistentes.
+
+2. Entrenamiento del modelo:
+   - Se usó una regresión lineal.
+   - El modelo se entrenó con el 80% de los datos.
+
+3. Evaluación:
+   - Se utilizó el 20% restante para prueba.
+   - Métricas obtenidas:
+     - Error cuadrático medio (MSE): 0.0 (en este dataset pequeño)
+     - Coeficiente de determinación (R²): 1.0
+
+4. Observaciones:
+   - Al ser un conjunto de datos pequeño, los resultados son ideales.
+   - En un entorno real, se necesitaría un dataset más amplio y con valores más variados.

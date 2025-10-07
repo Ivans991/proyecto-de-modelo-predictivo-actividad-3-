@@ -1,0 +1,19 @@
+Descripción de los datos - Proyecto de Predicción de Distancias
+
+El archivo dataset.csv contiene registros de viajes entre diferentes puntos de origen y destino. 
+Cada fila representa un trayecto con las siguientes variables:
+
+- origin: punto de salida (categórica)
+- dest: punto de llegada (categórica)
+- distance_km: distancia recorrida en kilómetros
+- hour: hora del día en formato 24h
+- day_of_week: día de la semana
+- month: mes (número)
+- avg_speed: velocidad promedio (km/h)
+- passenger_load: carga promedio de pasajeros (escala 0.5 a 1.5)
+- traffic_index: nivel de tráfico (0 a 1)
+- weather: condiciones climáticas (sunny, cloudy, rainy)
+- line_changes: número de cambios de línea
+- is_weekend: indicador de fin de semana
+
+Los datos fueron creados para fines de prueba y entrenamiento de un modelo de regresión lineal.
